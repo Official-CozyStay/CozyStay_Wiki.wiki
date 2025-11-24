@@ -10,8 +10,6 @@
   <a href="https://www.figma.com/design/cozystay">Figma 🎨</a>
 </p>
 
----
-
 ## 🏡 프로젝트 소개: CozyStay
 
 CozyStay는 여행자들이 **편안하고 안전한 숙소를 찾고 예약**할 수 있는 플랫폼을 목표로 합니다.
