@@ -89,7 +89,7 @@ CozyStay 프로젝트에 사용된 주요 기술 스택입니다. **Microservice
 | :--- | :--- | :--- |
 | **Backend** | 모정민 | [@JeongMin](https://github.com/mozmin/mozmin) |
 | **Backend** | 소영재 | [@YoungJae](https://github.com/YoungjaeSo/YoungjaeSo) |
-| **Frontend** | 박예은 | [@Yeeun](https://github.com/yeni023?tab=repositories) |
+| **Frontend** | 박예은 | [@Yeeun](https://github.com/yeni023/yeni023) |
 | **Full Stack** | 이예인 | [@Yeain](https://github.com/yeainlee?tab=repositories) |
 
 ## 📝 주차별 회의록 (Retrospective)
