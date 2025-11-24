@@ -18,8 +18,6 @@ CozyStay는 여행자들이 **편안하고 안전한 숙소를 찾고 예약**�
 
 ### [➡️ CozyStay의 상세 기획 및 목표가 궁금하다면? Wiki 바로가기](https://github.com/CozyStay/project-wiki/wiki)
 
----
-
 ## 🏢 CozyStay Organization
 
 CozyStay는 숙소 예약 플랫폼의 **확장성과 안정성**을 위해 **마이크로서비스 아키텍처(MSA)**를 채택했습니다. 각 서비스는 독립적으로 개발 및 배포되며, 서로 협력하여 완전하고 안정적인 숙소 예약 경험을 제공합니다.
@@ -31,8 +29,6 @@ CozyStay는 숙소 예약 플랫폼의 **확장성과 안정성**을 위해 **�
 | **Search Service** | 숙소 검색 및 필터링, 검색 인덱싱 관리 |
 | **Review Service** | 게스트 리뷰 생성/조회, 평점 계산 |
 | **Auth Service** | 사용자(게스트/호스트) 인증 및 인가 (JWT) |
-
----
 
 ## 🛠️ 개발 기술 스택 (Tech Stack)
 
@@ -87,8 +83,6 @@ CozyStay 프로젝트에 사용된 주요 기술 스택입니다. **Microservice
 * **[🛡️ 핵심 트러블 슈팅](https://github.com/CozyStay/project-wiki/wiki/Trouble-Shooting)**: **분산 트랜잭션** 처리 (SAGA 패턴)와 **실시간 예약 가용성** 처리 과정 극복기.
 * **[📚 심화 학습 기록](https://github.com/CozyStay/project-wiki/wiki/Study-History)**: 멀티 모듈 (Multi-Module) 설계 및 **Kotlin** 코루틴, **NestJS** 파이프라인 등 기술 심화 내용.
 
----
-
 ## 👥 CozyStay 개발팀
 
 | 역할 | 담당자 | GitHub Profile |
@@ -97,8 +91,6 @@ CozyStay 프로젝트에 사용된 주요 기술 스택입니다. **Microservice
 | **Backend** | 소영재 | [@YoungJae](https://github.com/YoungjaeSo/YoungjaeSo) |
 | **Frontend** | 박예은 | [@Yeeun](https://github.com/yeni023?tab=repositories) |
 | **Full Stack** | 이예인 | [@Yeain](https://github.com/yeainlee?tab=repositories) |
-
----
 
 ## 📝 주차별 회의록 (Retrospective)
 정기적인 회고를 통해 진행 상황을 공유하고, 기술적 난제를 해결하며 팀의 목표 달성도를 점검했습니다.
