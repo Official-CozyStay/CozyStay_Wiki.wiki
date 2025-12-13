@@ -17,10 +17,10 @@
 
 | 프로필 | 이름(Github) | 포지션 | 담당 역할 |
 |:---:|:---:|:---:|:---:|
-| <img src="https://i.pinimg.com/736x/e7/a8/71/e7a871fbf63e960fbcd8a76f977da0f9.jpg" width="100" height="100"> | **[모정민](https://github.com/mozmin/mozmin)** | BE | 서버 구축 및 DB 설계 |
+| <img src="https://i.pinimg.com/736x/cd/6b/af/cd6baf2c6f70b56f1e4e17e21d1b6f68.jpg" width="100" height="100"> | **[모정민](https://github.com/mozmin/mozmin)** | BE | 서버 구축 및 DB 설계 |
 | <img src="https://i.pinimg.com/736x/e7/a8/71/e7a871fbf63e960fbcd8a76f977da0f9.jpg" width="100" height="100"> | **[박예은](https://github.com/yeni023/yeni023)** | FE | UI/UX 구현 |
-| <img src="https://i.pinimg.com/736x/e7/a8/71/e7a871fbf63e960fbcd8a76f977da0f9.jpg" width="100" height="100"> | **[소영재](https://github.com/YoungjaeSo/YoungjaeSo)** | BE | 서버 구축 및 DB 설계 |
-| <img src="https://i.pinimg.com/736x/e7/a8/71/e7a871fbf63e960fbcd8a76f977da0f9.jpg" width="100" height="100"> | **[이예인](https://github.com/yeainlee?tab=repositories)** | Full Stack | UI/UX 구현 및 DB 설계 |
+| <img src="https://i.pinimg.com/736x/35/3d/79/353d791f7755d35a2577f38b4fd5a2bd.jpg" width="100" height="100"> | **[소영재](https://github.com/YoungjaeSo/YoungjaeSo)** | BE | 서버 구축 및 DB 설계 |
+| <img src="https://i.pinimg.com/736x/65/27/10/65271082f8d3453c7e403e91078fe49d.jpg" width="100" height="100"> | **[이예인](https://github.com/yeainlee?tab=repositories)** | Full Stack | UI/UX 구현 및 DB 설계 |
 
 ## 📅 정기 회의
 
