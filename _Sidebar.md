@@ -1,5 +1,5 @@
 ### ✨ Team
-- [저희 팀을 소개합니다 ⌯>ᴗ<⌯ಣ]()
+- [저희 팀을 소개합니다 ⌯>ᴗ<⌯ಣ](https://github.com/Official-CozyStay/CozyStay/wiki/Team)
 
 ### 📚 Study
 
